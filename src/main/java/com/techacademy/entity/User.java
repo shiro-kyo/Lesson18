@@ -25,10 +25,6 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Integer id;
 
-    public Integer getId() {   // ← これを追加（暫定でも可）
-        return id;
-    }
-
     /** 名前。20桁。null不許可 */
     @Column(length = 20, nullable = false)
     private String name;
